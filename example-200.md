@@ -1,3 +1,9 @@
+**json for response 200**
+
+***
+
+
+
 `{`
  
  `"storageCode": "fd9bbaf107574474bfca6414707d6c5f",`
