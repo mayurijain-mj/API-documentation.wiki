@@ -1,8 +1,8 @@
 # GET/STORAGE/CONTENTS
-> DESCRIPTION: To get the content for given storage for the tenant.
+> DESCRIPTION: To get content for given storage for the tenant.
 ## HEADER PARAMETER
 > * AUTHORISATION: `String`, _Required_.
-> * LIST-TYPE: `String`, _Required_, should be of one character and `values are - "D" for returning Directories, "F" for files, "A" for all objects`.
+> * LIST-TYPE: `String`, _Required_, Should be of one character and `values are - "D" for returning Directories, "F" for files, "A" for all objects`.
 > * STORAGE CODE: `String`, _Required_.
 > * TENANT CODE: `String`, _Required_.
 
