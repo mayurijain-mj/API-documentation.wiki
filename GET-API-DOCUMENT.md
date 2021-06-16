@@ -9,10 +9,17 @@ DESCRIPTION: To get the content for given storage for the tenant.
 
 ## RESPONSES 
 
-* ### 200 - OK/SUCCESSFUL 
+* ### 200 -   `OK/SUCCESSFUL` 
+#### Description - returns 200 on successful operation of API request
 
-#### **schema** - 
+#### **Schema** - [schema for response 200](https://github.com/mayurijain-mj/API-documentation/wiki/schema-200)
 
 
-#### **example**- [example for response 200](https://github.com/mayurijain-mj/API-documentation/wiki/example-200)
+#### **Example**- [example for response 200](https://github.com/mayurijain-mj/API-documentation/wiki/example-200)
+
+* ### 404 - `NOT FOUND`
+#### Description - request resource could not be found.
+
+* ### 412 - `PRE CONDITION FAILED`
+#### Description - server does not meet one of the preconditions put by the requester on the request header fields.
 
