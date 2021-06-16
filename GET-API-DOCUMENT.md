@@ -11,7 +11,7 @@ DESCRIPTION: To get the content for given storage for the tenant.
 
 * ### 200 - OK/SUCCESSFUL 
 
-#### **schema** -  
+#### **schema** -  [schema for response 200](https://github.com/mayurijain-mj/API-documentation/wiki/schema)
 
 
 #### **example**- 
