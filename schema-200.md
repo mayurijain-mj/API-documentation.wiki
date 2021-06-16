@@ -1,3 +1,7 @@
+_**schema for response 200**_
+
+***
+
 `object{5}`
 
 `StorageCode -  string, required`
