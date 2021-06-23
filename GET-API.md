@@ -11,9 +11,8 @@
 * ### 200 -   `OK/SUCCESSFUL` 
 > #### Description - returns 200 on successful operation of API request
 
-> #### **Schema** - _**schema for response 200**_
+> #### **Schema** -  _**schema for response 200**_
 
-***
 
 `object{5}`
 
@@ -33,43 +32,47 @@
 
 `url -  string`
 
-> #### **Example**- **json for response 200**
+
 
 ***
 
+> #### **Example**-  **json for response 200** 
 
 
-`{`
- 
- `"storageCode": "fd9bbaf107574474bfca6414707d6c5f",`
- 
- `"storageTypeCode": "S3",`
- 
- `"baseLocationURI": "xall.tnt.xyz.inv.base",`
- 
- `"location": "\\",`
- 
- `"contents": [`
- 
-   `{`
- 
-     `"name": "inv.jpeg",`
- 
-     `"type": "F"`
- 
-   `},`
- 
-   `{`
- 
-     `"name": "inv_sub",`
- 
-     `"type": "D"`
- 
-   `}`
- 
- `]`
 
-`}`
+{
+ 
+  "storageCode": "fd9bbaf107574474bfca6414707d6c5f",
+ 
+  "storageTypeCode": "S3",
+ 
+  "baseLocationURI": "xall.tnt.xyz.inv.base",
+ 
+  "location": "\\",
+ 
+  "contents": [
+ 
+        {
+ 
+      "name": "inv.jpeg",
+ 
+      "type": "F"
+ 
+        },
+ 
+       {
+ 
+     "name": "inv_sub",
+ 
+     "type": "D"
+ 
+       }
+ 
+    ]
+
+}
+
+***
 
 * ### 404 - `NOT FOUND`
 > #### Description - request resource could not be found.
