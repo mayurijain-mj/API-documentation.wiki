@@ -33,12 +33,6 @@
 
 `url -  string`
 
-
-
-
-
-
-
 > #### **Example**- **json for response 200**
 
 ***
