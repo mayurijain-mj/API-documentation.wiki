@@ -11,10 +11,31 @@
 * ### 200 -   `OK/SUCCESSFUL` 
 > #### Description - returns 200 on successful operation of API request
 
-> #### **Schema** - [schema for response 200](https://github.com/mayurijain-mj/API-documentation/wiki/schema-200)
+> #### **Schema** - _**schema for response 200**_
+
+***
+
+`object{5}`
+
+`StorageCode -  string, required`
+
+`StorageTypeCode - string, required`
+
+`baseLocation URI - string, required`
+
+`content array[object] {4}`
+
+`name -  string, required`
+
+`type -  string, required`
+
+`uri -  string, required`
+
+`url -  string`
 
 
-> #### **Example**- [example for response 200](https://github.com/mayurijain-mj/API-documentation/wiki/example-200)
+
+> #### **Example**- 
 
 * ### 404 - `NOT FOUND`
 > #### Description - request resource could not be found.
